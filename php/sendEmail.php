@@ -56,7 +56,7 @@ try {
     Resend::client($_ENV['RESEND_API_KEY'])->emails->send([
         'from' => 'Formulario <formulario@mail.mjeimports.store>',
         'to' => ['mjeimports33@gmail.com'],
-        'subject' => 'Nueva encuesta de formulario web - MJE Imports',
+        'subject' => 'Nueva encuesta - MJE Imports',
         'html' => $html,
     ]);
 

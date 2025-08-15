@@ -10,7 +10,7 @@
     <tr>
       <td style="text-align:center">
         <img src="https://mjeimports.store/logo.png" alt="MJE Imports" style="max-width:150px;margin-bottom:20px">
-        <h2 style="margin-bottom:0">Nueva solicitud recibida</h2>
+        <h2 style="margin-bottom:0">Resultados de encuesta</h2>
       </td>
     </tr>
 
