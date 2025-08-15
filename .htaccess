@@ -1,0 +1,23 @@
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [L]
+
+RewriteRule ^api/lang$ php/lang.php [L,QSA]
+RewriteRule ^api/contact$ php/sendEmail.php [L,QSA]
+
+<Files "php/lang.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "php/sendEmail.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "php/templates/newMessage.php">
+    Order Allow,Deny
+    Deny from all
+</Files>

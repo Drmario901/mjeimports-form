@@ -1,0 +1,18 @@
+{
+    "name": "tigrito/tigrito-landing-form",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Tigrito\\TigritoLandingForm\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Heroncore Software"
+        }
+    ],
+    "require": {
+        "resend/resend-php": "^0.16.0",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
